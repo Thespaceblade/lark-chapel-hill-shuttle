@@ -1,6 +1,7 @@
 .shell {
   position: relative;
-  height: 100dvh;
+  /* Leave room for the shared JasonInData bar above the map. */
+  height: calc(100dvh - var(--jid-bar-h, 0px));
   width: 100%;
   overflow: hidden;
   font-family: var(--font);
@@ -26,7 +27,7 @@
   top: 0;
   left: 0;
   width: min(440px, 100vw);
-  max-height: 100dvh;
+  max-height: calc(100dvh - var(--jid-bar-h, 0px));
   overflow: auto;
   -webkit-overflow-scrolling: touch;
   background: #000;
@@ -442,8 +443,8 @@
   .shell {
     display: grid;
     grid-template-rows: minmax(0, 1fr) auto;
-    height: 100dvh;
-    height: 100svh;
+    height: calc(100dvh - var(--jid-bar-h, 0px));
+    height: calc(100svh - var(--jid-bar-h, 0px));
   }
 
   .mapPane {

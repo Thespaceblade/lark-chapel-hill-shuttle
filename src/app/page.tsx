@@ -12,7 +12,6 @@ import {
 } from "@/lib/schedule";
 import { displayEtaMinutes } from "@/lib/loop";
 import LarkMark from "@/components/LarkMark";
-import CreditBar from "@/components/CreditBar";
 import NotifyPanel from "@/components/NotifyPanel";
 import styles from "./page.module.css";
 
@@ -429,7 +428,6 @@ export default function HomePage() {
 
         {error ? <p className={styles.error}>{error}</p> : null}
 
-        <CreditBar />
       </aside>
     </main>
   );

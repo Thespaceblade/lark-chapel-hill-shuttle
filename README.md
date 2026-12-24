@@ -1,8 +1,14 @@
-# Lark Chapel Hill Shuttle Locator
+<h1 align="center">Lark Shuttle Tracker</h1>
 
-Live Motive share polling (Python CLI) plus a **Vercel Next.js tracker** at the repo root.
+<p align="center">Live positions and arrival times for the Lark Chapel Hill shuttle.</p>
 
-**Production:** https://lark-shuttle.vercel.app
+<p align="center">
+  <a href="https://larkshuttle.jasonindata.com"><b>Track the shuttle</b></a>
+</p>
+
+<a href="https://larkshuttle.jasonindata.com"><img src=".github/images/tracker.jpg" width="100%" alt="Lark Shuttle Tracker"></a>
+
+A Next.js live map with next-stop ETAs and arrival alerts, plus a Python command line tool that polls the shuttle feed and logs its history.
 
 ## Web app (Vercel)
 

@@ -1,4 +1,10 @@
-<h1 align="center">Lark Shuttle Tracker</h1>
+<a href="https://larkshuttle.jasonindata.com">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset=".github/images/cover.jpg">
+    <source type="image/avif" srcset=".github/images/cover.avif">
+    <img src=".github/images/cover.webp" width="100%" alt="Lark Shuttle Tracker: live positions and arrival times in Chapel Hill">
+  </picture>
+</a>
 
 <p align="center">Live positions and arrival times for the Lark Chapel Hill shuttle.</p>
 
